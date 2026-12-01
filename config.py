@@ -1,0 +1,15 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATASET_NAME = "oxford_flowers102"
+NUM_CLASSES = 102
+IMAGE_SIZE = 224
+BATCH_SIZE = 32
+SEED = 42
+EPOCHS = 15
+FINE_TUNE_EPOCHS = 8
+LEARNING_RATE = 1e-3
+FINE_TUNE_LEARNING_RATE = 1e-5
+AUTOTUNE = "AUTOTUNE"
+
+DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "results"

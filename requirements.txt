@@ -1,0 +1,6 @@
+tensorflow>=2.15,<2.20
+tensorflow-datasets>=4.9.4
+numpy>=1.26,<2.0
+pandas>=2.1
+matplotlib>=3.8
+scikit-learn>=1.3
